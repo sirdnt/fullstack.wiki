@@ -23,3 +23,7 @@ ng serve --open
 ```bash
 ng generate component components/<name>
 ```
+or shortcut
+```bash
+ng g c components/<name>
+```
